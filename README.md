@@ -53,3 +53,13 @@ The 10,000 largest private funds that SEC registered and exempt reporting advise
 SEC Form ADV Part 1A Schedule D, Section 7.B.(1), a US government work. Every person's name, email and phone is left out; funds, advisers and service providers are firms only. This sample is released under CC BY 4.0: credit SpecStream (https://specstream.ai).
 
 Also on Hugging Face: https://huggingface.co/datasets/SpecStreamAI/us-sec-private-funds-2026 and Kaggle: https://www.kaggle.com/datasets/specstream/us-sec-private-funds-2026
+
+## Related data and plans
+
+* Investors and private funds: [VC and PE investor data](https://specstream.ai/vc-pe-investor-data)
+* Open samples with DOIs: [private fund managers from SEC Form ADV](https://zenodo.org/records/24814044) and [SEC Form C crowdfunding companies](https://zenodo.org/records/24814059)
+* API reference, quickstarts and the MCP server: [specstream.ai/docs](https://specstream.ai/docs)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
